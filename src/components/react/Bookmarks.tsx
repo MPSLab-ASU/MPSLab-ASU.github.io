@@ -438,15 +438,6 @@ const BOOKMARK_GROUPS: BookmarkGroup[] = [
       },
     ],
   },
-  {
-    category: "Lekha",
-    links: [
-      {
-        label: "DV ParentVue",
-        url: "https://az-tuhsd-psv.edupoint.com/Home_PXP2.aspx",
-      },
-    ],
-  },
 ];
 
 export default function Bookmarks() {
