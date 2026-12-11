@@ -5,6 +5,7 @@ joinDate: "2026"
 email: "ncillier@asu.edu"
 github: "https://github.com/noahcilliers"
 linkedin: "https://www.linkedin.com/in/noah-cilliers/"
+resume: "/docs/resumes/noah-cilliers.pdf"
 order: 4
 image: "/images/members/noah-cilliers.jpg"
 researchInterests: ["Intelligent Transportation Systems"]
